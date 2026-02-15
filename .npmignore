@@ -1,0 +1,13 @@
+AGENTS.md
+CLAUDE.md
+PLAN.md
+.claude/
+tests/
+benchmarks/
+examples/
+.gitignore
+*.log
+.DS_Store
+coverage/
+node_modules/
+.git/
